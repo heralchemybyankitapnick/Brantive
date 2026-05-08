@@ -1,0 +1,29 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:      #f2ece4;
+  --purple:  #2b1f4e;
+  --crimson: #8b1a1a;
+  --muted:   #9e8e82;
+  --shape-border: rgba(43,31,78,0.18);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background: var(--bg);
+  color: var(--purple);
+  overflow-x: hidden;
+}
+
+/* Fade-up animation */
+.fade-up {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.85s ease, transform 0.85s ease;
+}
+.fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
